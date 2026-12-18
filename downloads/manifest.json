@@ -1,0 +1,114 @@
+[
+  {
+    "file": "english-mastery-manual.pdf",
+    "title": "Manual completo de inglés",
+    "description": "Manual del alumno con el contenido completo de cada lección.",
+    "pages": 814,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-gramatica.pdf",
+    "title": "Libro de gramática · Inglés",
+    "description": "Solo la parte gramatical y contrastiva de cada lección, para consulta rápida.",
+    "pages": 415,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-cuaderno.pdf",
+    "title": "Cuaderno de ejercicios · Inglés",
+    "description": "Ejercicios imprimibles sin respuestas (ver Solucionario).",
+    "pages": 525,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-solucionario.pdf",
+    "title": "Solucionario · Inglés",
+    "description": "Respuestas con su explicación y respuestas modelo de las tareas de expresión.",
+    "pages": 369,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-examenes.pdf",
+    "title": "Exámenes por nivel · Inglés",
+    "description": "Exámenes de práctica por nivel con clave de respuestas y rúbricas.",
+    "pages": 251,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-vocabulario.pdf",
+    "title": "Diccionario temático y listas de vocabulario · Inglés",
+    "description": "Vocabulario por lección y lista alfabética con AFI.",
+    "pages": 124,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-pronunciacion.pdf",
+    "title": "Guía de pronunciación · Inglés",
+    "description": "Todas las secciones de pronunciación con AFI y consejos.",
+    "pages": 186,
+    "prog": "en"
+  },
+  {
+    "file": "english-mastery-plan-y-seguimiento.pdf",
+    "title": "Plan de estudios y hojas de seguimiento · Inglés",
+    "description": "Programa completo de niveles, módulos y lecciones, con hojas de seguimiento imprimibles.",
+    "pages": 18,
+    "prog": "en"
+  },
+  {
+    "file": "deutsch-meister-manual.pdf",
+    "title": "Manual completo de alemán",
+    "description": "Manual del alumno con el contenido completo de cada lección.",
+    "pages": 619,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-gramatica.pdf",
+    "title": "Libro de gramática · Alemán",
+    "description": "Solo la parte gramatical y contrastiva de cada lección, para consulta rápida.",
+    "pages": 306,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-cuaderno.pdf",
+    "title": "Cuaderno de ejercicios · Alemán",
+    "description": "Ejercicios imprimibles sin respuestas (ver Solucionario).",
+    "pages": 391,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-solucionario.pdf",
+    "title": "Solucionario · Alemán",
+    "description": "Respuestas con su explicación y respuestas modelo de las tareas de expresión.",
+    "pages": 276,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-examenes.pdf",
+    "title": "Exámenes por nivel · Alemán",
+    "description": "Exámenes de práctica por nivel con clave de respuestas y rúbricas.",
+    "pages": 218,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-vocabulario.pdf",
+    "title": "Diccionario temático y listas de vocabulario · Alemán",
+    "description": "Vocabulario por lección y lista alfabética con AFI.",
+    "pages": 115,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-pronunciacion.pdf",
+    "title": "Guía de pronunciación · Alemán",
+    "description": "Todas las secciones de pronunciación con AFI y consejos.",
+    "pages": 140,
+    "prog": "de"
+  },
+  {
+    "file": "deutsch-meister-plan-y-seguimiento.pdf",
+    "title": "Plan de estudios y hojas de seguimiento · Alemán",
+    "description": "Programa completo de niveles, módulos y lecciones, con hojas de seguimiento imprimibles.",
+    "pages": 15,
+    "prog": "de"
+  }
+]
